@@ -1,0 +1,15 @@
+{
+  "roles": [
+    {"name": "admin"},
+    {"name": "customer"}
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "email": "admin@example.com",
+      "phone_number": "1234567890",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ]
+}
